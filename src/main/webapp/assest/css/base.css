@@ -1,0 +1,30 @@
+:root{
+    --white-color:#ffffff;
+    --black-color:#000000;
+    --text-color:#333;
+}
+*{
+    box-sizing: inherit;
+
+}
+html{
+    box-sizing: border-box;
+    font-size: 62.5%;
+    line-height: 1.6rem;
+    font-family: 'Roboto', sans-serif ,'inter';
+
+}
+.grid{
+    width: 1200px;
+    max-width: 100%;
+    margin: 0 auto;
+}
+.grid__full-width{
+    width: 100%;
+
+}
+.grid__row{
+    display: flex;
+    flex-wrap: wrap;
+
+}
