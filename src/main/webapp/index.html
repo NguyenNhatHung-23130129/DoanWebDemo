@@ -1,14 +1,232 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="vi">
 <head>
     <meta charset="UTF-8">
-    <title>Title</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MobileStore - Cửa hàng điện thoại chính hãng</title>
+    <link rel="stylesheet" href="assest/css/base.css">
+    <link rel="stylesheet" href="assest/css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
 <body>
-<h1>hello</h1>
-<header>
+    <header class="header">
+        <div class="grid">
+            <div class="header__top">
+                <div class="header__contact">
+                    <span><i class="fas fa-phone"></i> 1900 1234</span>
+                    <span><i class="fas fa-envelope"></i> support@mobilestore.vn</span>
+                </div>
+                <div class="header__auth">
+                    <a href="#">Đăng nhập</a>
+                    <a href="#">Đăng ký</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="header__main">
+            <div class="grid">
+                <div class="header__logo">
+                    <h1>MobileStore</h1>
+                </div>
+                
+                <div class="header__search">
+                    <input type="text" placeholder="Tìm kiếm điện thoại...">
+                    <button><i class="fas fa-search"></i></button>
+                </div>
+                
+                <div class="header__cart">
+                    <a href="#">
+                        <i class="fas fa-shopping-cart"></i>
+                        <span class="cart-count">0</span>
+                        <span>Giỏ hàng</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+        
+        <nav class="navbar">
+            <div class="grid">
+                <ul class="navbar__menu">
+                    <li class="navbar__item navbar__item--active"><a href="#">Trang chủ</a></li>
+                    <li class="navbar__item"><a href="#">Điện thoại</a></li>
+                    <li class="navbar__item"><a href="#">iPhone</a></li>
+                    <li class="navbar__item"><a href="#">Samsung</a></li>
+                    <li class="navbar__item"><a href="#">Xiaomi</a></li>
+                    <li class="navbar__item"><a href="#">Oppo</a></li>
+                    <li class="navbar__item"><a href="#">Khuyến mãi</a></li>
+                    <li class="navbar__item"><a href="#">Tin tức</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
 
-</header>
+    <section class="banner">
+        <div class="grid">
+            <div class="banner__slider">
+                <div class="banner__slide banner__slide--active">
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=1200&h=400&fit=crop" alt="Banner">
+                    <div class="banner__content">
+                        <h2>iPhone 15 Pro Max</h2>
+                        <p>Siêu phẩm mới nhất từ Apple</p>
+                        <a href="#" class="btn btn--primary">Mua ngay</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
 
+    <section class="categories">
+        <div class="grid">
+            <h2 class="section-title">Danh mục sản phẩm</h2>
+            <div class="categories__list">
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="iPhone"><span>iPhone</span></div>
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Samsung"><span>Samsung</span></div>
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Xiaomi"><span>Xiaomi</span></div>
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Oppo"><span>Oppo</span></div>
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Vivo"><span>Vivo</span></div>
+                <div class="category-item"><img src="https://cdn-icons-png.flaticon.com/512/644/644458.png" alt="Realme"><span>Realme</span></div>
+            </div>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="grid">
+            <h2 class="section-title">Sản phẩm nổi bật</h2>
+            <div class="products__filter">
+                <button class="filter-btn active">Tất cả</button>
+                <button class="filter-btn">iPhone</button>
+                <button class="filter-btn">Samsung</button>
+                <button class="filter-btn">Xiaomi</button>
+            </div>
+            
+            <div class="products__list">
+                <div class="product-card">
+                    <div class="product-card__badge">Mới</div>
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1592750475338-74b7b21085ab?w=300&h=300&fit=crop" alt="iPhone 15 Pro"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">iPhone 15 Pro Max 256GB</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(4.8)</span></div>
+                        <div class="product-card__price"><span class="price-new">34.990.000₫</span><span class="price-old">36.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__badge sale">-10%</div>
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=300&h=300&fit=crop" alt="Samsung S24"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Samsung Galaxy S24 Ultra</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(5.0)</span></div>
+                        <div class="product-card__price"><span class="price-new">29.990.000₫</span><span class="price-old">33.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1598327105666-5b89351aff70?w=300&h=300&fit=crop" alt="Xiaomi 14"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Xiaomi 14 Pro 5G</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(4.0)</span></div>
+                        <div class="product-card__price"><span class="price-new">19.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__badge hot">Hot</div>
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1565849904461-04a58ad377e0?w=300&h=300&fit=crop" alt="Oppo Find X7"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Oppo Find X7 Ultra</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star-half-alt"></i><span>(4.5)</span></div>
+                        <div class="product-card__price"><span class="price-new">24.990.000₫</span><span class="price-old">26.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?w=300&h=300&fit=crop" alt="iPhone 14"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">iPhone 14 Pro 128GB</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><span>(4.9)</span></div>
+                        <div class="product-card__price"><span class="price-new">24.990.000₫</span><span class="price-old">27.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-card__image"><img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?w=300&h=300&fit=crop" alt="Samsung A55"></div>
+                    <div class="product-card__info">
+                        <h3 class="product-card__name">Samsung Galaxy A55 5G</h3>
+                        <div class="product-card__rating"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="far fa-star"></i><span>(4.2)</span></div>
+                        <div class="product-card__price"><span class="price-new">9.990.000₫</span></div>
+                        <div class="product-card__actions"><button class="btn btn--primary"><i class="fas fa-cart-plus"></i> Thêm vào giỏ</button><button class="btn btn--secondary"><i class="far fa-heart"></i></button></div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="products__view-all">
+                <a href="#" class="btn btn--outline">Xem tất cả sản phẩm <i class="fas fa-arrow-right"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="services">
+        <div class="grid">
+            <div class="services__list">
+                <div class="service-item"><i class="fas fa-truck"></i><h3>Giao hàng miễn phí</h3><p>Đơn hàng từ 5 triệu</p></div>
+                <div class="service-item"><i class="fas fa-shield-alt"></i><h3>Bảo hành chính hãng</h3><p>12 tháng toàn quốc</p></div>
+                <div class="service-item"><i class="fas fa-undo"></i><h3>Đổi trả trong 30 ngày</h3><p>Nếu có lỗi từ NSX</p></div>
+                <div class="service-item"><i class="fas fa-headset"></i><h3>Hỗ trợ 24/7</h3><p>Tư vấn nhiệt tình</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="grid">
+            <div class="footer__content">
+                <div class="footer__about">
+                    <h3>MobileStore</h3>
+                    <p>Chuyên cung cấp điện thoại chính hãng các thương hiệu lớn: iPhone, Samsung, Xiaomi, Oppo, Vivo...</p>
+                    <div class="footer__social">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-tiktok"></i></a>
+                    </div>
+                </div>
+                <div class="footer__links">
+                    <h3>Liên kết nhanh</h3>
+                    <ul>
+                        <li><a href="#">Về chúng tôi</a></li>
+                        <li><a href="#">Chính sách bảo hành</a></li>
+                        <li><a href="#">Phương thức thanh toán</a></li>
+                        <li><a href="#">Hướng dẫn mua hàng</a></li>
+                        <li><a href="#">Câu hỏi thường gặp</a></li>
+                    </ul>
+                </div>
+                <div class="footer__contact">
+                    <h3>Liên hệ</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Đường ABC, Quận 1, TP.HCM</li>
+                        <li><i class="fas fa-phone"></i> 1900 1234</li>
+                        <li><i class="fas fa-envelope"></i> support@mobilestore.vn</li>
+                        <li><i class="fas fa-clock"></i> 8:00 - 21:00 (T2-CN)</li>
+                    </ul>
+                </div>
+                <div class="footer__newsletter">
+                    <h3>Đăng ký nhận tin</h3>
+                    <p>Nhận thông tin khuyến mãi mới nhất</p>
+                    <form class="newsletter-form">
+                        <input type="email" placeholder="Email của bạn">
+                        <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>&copy; 2024 MobileStore. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
